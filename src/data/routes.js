@@ -5,11 +5,11 @@ import { ROUTE_VIDEOS } from "./videos/routes";
 // Vancouver:
 // Burnaby: sprott @ hwy 1
 // SFU:
-// UBC: (extend agronomy (toronto), acadia?)
+// UBC:
 // Richmond: south dyke; ...and around steveston
 // YVR:
 // New Westminster:
-// North Vancouver (city): MUP at NE corner of grand blvd
+// North Vancouver (city):
 // North Vancouver (district): dollarton; mt seymour;
 // West Vancouver: spirit trail alt.?; ...more
 // Surrey: scott rd; serpentine; timbers; fraser hwy;
@@ -671,8 +671,8 @@ export const ROUTES = {
   },
   brunetteFraser: {
     name: "Brunette Fraser Regional Greenway",
-    regions: [REGIONS.burnaby, REGIONS.newWestminster],
     shortName: "Brunette Fraser Gr.",
+    regions: [REGIONS.burnaby, REGIONS.newWestminster],
     legs: [
       { videos: { southbound: ROUTE_VIDEOS.brunetteFraserSb } },
       {
@@ -2256,8 +2256,8 @@ export const ROUTES = {
   lynnValley: {
     name: "Lynn Valley Rd",
     regions: [REGIONS.northVancouver],
-    legs: [{ videos: {} }],
     isIncomplete: true,
+    legs: [{ videos: {} }],
     notes:
       "Extends up to around Peters Rd. Inconsistent infrastructure, often very uncomfortable and bad.",
   },
@@ -2852,8 +2852,8 @@ export const ROUTES = {
   pocoTrail: {
     name: "Traboulay PoCo Trail",
     shortName: "PoCo Trail",
-    isIncomplete: true,
     regions: [REGIONS.portCoquitlam],
+    isIncomplete: true,
     legs: [
       { name: "South Pitt River", videos: { eastbound: ROUTE_VIDEOS.pocoEb } },
     ],
@@ -3521,7 +3521,7 @@ export const ROUTES = {
       "A mild hill over the skytrain. Quite busy with several slip lanes, which makes it uncomfortable. Connecting to/from Templeton Station Rd or the path south of Miller is not the most intuitive.",
   },
   terminalPath: {
-    name: "Terminal Ave Path",
+    name: "Terminal Ave Path", // Northern?
     regions: [REGIONS.vancouver],
     legs: [
       {
