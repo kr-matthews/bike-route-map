@@ -639,4 +639,14 @@ export const UPGRADE_VIDEOS = {
     position: [49.23467, -123.1552],
     region: REGIONS.vancouver,
   },
+  odlinBrowngateWb26: {
+    id: "0j-Xfqd5aE8",
+    title: "Odlin - Browngate Rd to Aberdeen Station",
+    routeNames: [ROUTES.odlin.name],
+    direction: "westbound",
+    date: new Date("Nov 26 2026"),
+    minutes: 2,
+    position: [49.18295, -123.13412],
+    region: REGIONS.richmond,
+  },
 };
