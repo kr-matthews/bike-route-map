@@ -9,7 +9,6 @@ import {
   GRAND_BLVD_W_19TH_SE,
   GRAND_BLVD_W_KEITH_NE,
 } from "../intersections";
-import { ROUTES } from "../routes";
 import { ROUTE_VIDEOS } from "../videos/routes";
 
 const GRAND_BLVD_E_KEITH_NW_N = [49.31369, -123.05667];
@@ -32,24 +31,23 @@ export const GRAND_BLVD = [
   {
     description: "crossing keith, e blvd",
     type: "mixed",
-    oneWay: "recommended",
     videoIds: [ROUTE_VIDEOS.queensburySb.id, ROUTE_VIDEOS.grandBlvdSb.id],
     positions: [GRAND_BLVD_E_KEITH_NW, GRAND_BLVD_E_KEITH_SW],
   },
 
   // SE triangle
   {
-    routeNames: [ROUTES.grandBlvd.name],
     description: "se corner - hyp",
     type: "dedicated",
+    undesignated: true,
     oneWay: "required",
     hideArrows: true,
     positions: [GRAND_BLVD_E_KEITH_NW_N, GRAND_BLVD_E_KEITH_NW_W],
   },
   {
-    routeNames: [ROUTES.grandBlvd.name],
     description: "se corner - e",
     type: "dedicated",
+    undesignated: true,
     oneWay: "required",
     hideArrows: true,
     videoIds: [ROUTE_VIDEOS.queensburySb.id, ROUTE_VIDEOS.grandBlvdSb.id],
@@ -57,7 +55,6 @@ export const GRAND_BLVD = [
     positions: [GRAND_BLVD_E_KEITH_NW_N, GRAND_BLVD_E_KEITH_NW],
   },
   {
-    routeNames: [ROUTES.grandBlvd.name],
     description: "se corner - s",
     type: "dedicated",
     oneWay: "required",
@@ -77,16 +74,14 @@ export const GRAND_BLVD = [
 
   // route
   {
-    routeNames: [ROUTES.grandBlvd.name],
-    description: "eb",
+    description: "s side of 19th",
     type: "combined",
-    oneWay: "required",
     positions: [GRAND_BLVD_W_19TH_SE, GRAND_BLVD_E_19TH_SW],
   },
   {
-    routeNames: [ROUTES.grandBlvd.name],
     description: "sb",
     type: "dedicated",
+    undesignated: true,
     oneWay: "required",
     videoIds: [ROUTE_VIDEOS.grandBlvdSb.id],
     positions: [
@@ -134,7 +129,6 @@ export const GRAND_BLVD = [
     ],
   },
   {
-    routeNames: [ROUTES.grandBlvd.name],
     description: "wb",
     type: "combined",
     oneWay: "required",

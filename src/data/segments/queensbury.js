@@ -49,7 +49,6 @@ export const QUEENSBURY = [
   {
     description: "keith s side, queensbury to e",
     type: "mixed",
-    oneWay: "recommended",
     videoIds: [ROUTE_VIDEOS.queensburySb.id, ROUTE_VIDEOS.grandBlvdSb.id],
     positions: [GRAND_BLVD_E_KEITH_SW, QUEENSBURY_KEITH_SE],
   },

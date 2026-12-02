@@ -237,7 +237,7 @@ export const GREEN_NECKLACE = [
     positions: [GRAND_BLVD_W_19TH_NE, GRAND_BLVD_W_19TH_SE],
   },
   {
-    routeNames: [ROUTES.greenNecklace.name],
+    routeNames: [ROUTES.grandBlvd.name, ROUTES.greenNecklace.name],
     description: "grand blvd w",
     type: "dedicated",
     videoIds: [ROUTE_VIDEOS.greenNecklaceCw.id, ROUTE_VIDEOS.grandBlvdNb.id],

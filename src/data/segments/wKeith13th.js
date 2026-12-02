@@ -160,11 +160,19 @@ export const W_KEITH_13TH = [
   // both
   {
     routeNames: [ROUTES.wKeith13th.name],
-    description: "st andrews to grand blvd",
+    description: "st andrews to grand blvd w",
     type: "shared",
+    videoIds: [ROUTE_VIDEOS.wKeith13thWb.id, ROUTE_VIDEOS.wKeith13thEb.id],
+    positions: [ST_ANDREWS_13TH, GRAND_BLVD_W_13TH],
+  },
+  {
+    routeNames: [ROUTES.wKeith13th.name],
+    description: "crossing grand blvd",
+    type: "shared",
+    undesignated: true,
     videoIds: [ROUTE_VIDEOS.wKeith13thWb.id, ROUTE_VIDEOS.wKeith13thEb.id],
     videoIdsStartAtEnd: [ROUTE_VIDEOS.wKeith13thWb.id],
     videoIdsEndAtEnd: [ROUTE_VIDEOS.wKeith13thEb.id],
-    positions: [ST_ANDREWS_13TH, GRAND_BLVD_W_13TH, GRAND_BLVD_E_13TH_W],
+    positions: [GRAND_BLVD_W_13TH, GRAND_BLVD_E_13TH_W],
   },
 ];

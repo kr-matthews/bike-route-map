@@ -1570,10 +1570,10 @@ export const ROUTES = {
   },
   grandBlvd: {
     name: "Grand Blvd",
-    isOneWay: true,
     regions: [REGIONS.northVancouver],
     legs: [
       {
+        name: "Former one-way paths in the interior of the park",
         videos: {
           southbound: ROUTE_VIDEOS.grandBlvdSb,
         },
@@ -1586,7 +1586,7 @@ export const ROUTES = {
       },
     ],
     notes:
-      "Originally a clockwise loop around the inside edge of the park, but then the west (northbound) portion was reallocated to pedestrians because part of Grand Blvd W was reallocated for an upgraded Green Necklace segment. Now it's only southbound and only on the east side. Gradual but significant hill.",
+      "Originally a clockwise loop around the inside edge of the park, but in 2026 part of Grand Blvd W was reallocated for a dedicated bi-directional bike lane. Now the old paths along the perimeter of the park are mostly pedestrian-only",
   },
   grantMcconachie: {
     name: "Grant McConachie Way",
@@ -1673,7 +1673,7 @@ export const ROUTES = {
       },
     ],
     notes:
-      "A MUP circling through the city. The part through Grand Boulevard Park has had some adjustments and may change again.",
+      "A MUP circling through the city. The part at Grand Blvd was relocated from one-way paths in the park to a bi-directional lane on Grand Blvd W in 2026.",
   },
   guildford: {
     name: "Guildford Way",
@@ -1977,7 +1977,7 @@ export const ROUTES = {
       },
     ],
     notes:
-      "Varies in quality, but generally the further east you are the worse it is. The painted lane is usually against the curb. The westbound shared lane is downhill.",
+      "Varies in quality, but generally the further east you are the worse it is. The painted lane is usually against the curb. The westbound shared lane is downhill. Formerly you might want to connect to Grand Blvd E, but the bike lane has been relocated to Grand Blvd W.",
   },
   kensington: {
     name: "Kensington Urban Trail",
