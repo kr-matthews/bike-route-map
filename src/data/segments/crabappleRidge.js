@@ -26,6 +26,7 @@ const DALEMORE_BLUNDELL = [49.15566, -123.18761];
 const GABRIOLA_BLUNDELL = [49.15566, -123.1898];
 const BOWEN_BOWEN = [49.15874, -123.1895];
 const QUILCHENA_DECOURCY = [49.15946, -123.18697];
+const MARRINGTON_GRANVILLE = [49.1628, -123.18857];
 const BARNARD_RIVER_NE = [49.17414, -123.18796];
 
 export const CRABAPPLE_RIDGE = [
@@ -269,7 +270,7 @@ export const CRABAPPLE_RIDGE = [
   },
   {
     routeNames: [ROUTES.crabappleRidge.name],
-    description: "quilchena to barnard",
+    description: "quilchena to granville",
     type: "quiet",
     videoIds: [ROUTE_VIDEOS.crabappleSb.id],
     positions: [
@@ -279,7 +280,17 @@ export const CRABAPPLE_RIDGE = [
       [49.16091, -123.18889],
       [49.16093, -123.18882],
       [49.16093, -123.18854],
-      [49.1628, -123.18857],
+      MARRINGTON_GRANVILLE,
+    ],
+  },
+  {
+    routeNames: [ROUTES.crabappleRidge.name],
+    description: "granville: marrington to barnard",
+    type: "quiet",
+    videoIds: [ROUTE_VIDEOS.crabappleSb.id, ROUTE_VIDEOS.granvilleEb.id],
+    videoIdsStartAtStart: [ROUTE_VIDEOS.granvilleEb.id],
+    positions: [
+      MARRINGTON_GRANVILLE,
       [49.16281, -123.18473],
       [49.16282, -123.1846],
       [49.16286, -123.18453],

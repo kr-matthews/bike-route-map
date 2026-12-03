@@ -1607,7 +1607,12 @@ export const ROUTES = {
     name: "Granville Ave",
     regions: [REGIONS.richmond],
     legs: [
-      { videos: { westbound: ROUTE_VIDEOS.granvilleWb } },
+      {
+        videos: {
+          eastbound: ROUTE_VIDEOS.granvilleEb,
+          westbound: ROUTE_VIDEOS.granvilleWb,
+        },
+      },
       {
         name: "Connection from Garden City Rd",
         videos: { westbound: ROUTE_VIDEOS.citation },

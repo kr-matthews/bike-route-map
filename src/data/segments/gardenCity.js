@@ -134,6 +134,8 @@ export const GARDEN_CITY = [
     description: "from granville to nb",
     oneWay: "required",
     type: "painted",
+    videoIds: [ROUTE_VIDEOS.granvilleEb.id],
+    videoIdsEndAtEnd: [ROUTE_VIDEOS.granvilleEb.id],
     positions: [
       GARDEN_CITY_GRANVILLE_W,
       [49.16308, -123.12534],

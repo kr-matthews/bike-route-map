@@ -35,7 +35,7 @@ const WB_PRE_GILBERT = [49.16284, -123.14721];
 export const GRANVILLE = [
   // east end
   {
-    description: "barnard to no. 1",
+    description: "garden city to shell",
     type: "shared",
     undesignated: true,
     videoIds: [ROUTE_VIDEOS.granvilleWb.id],
@@ -50,12 +50,12 @@ export const GRANVILLE = [
     ],
   },
 
-  //
+  // west end
   {
     routeNames: [ROUTES.granville.name],
     description: "barnard to no. 1",
     type: "shared",
-    videoIds: [ROUTE_VIDEOS.granvilleWb.id],
+    videoIds: [ROUTE_VIDEOS.granvilleEb.id, ROUTE_VIDEOS.granvilleWb.id],
     positions: [
       BARNARD_GRANVILLE,
       [49.16294, -123.18431],
@@ -67,12 +67,14 @@ export const GRANVILLE = [
       NO_1_GRANVILLE_W,
     ],
   },
+
   // eb
   {
     routeNames: [ROUTES.granville.name],
     description: "from no. 1",
     type: "painted",
     oneWay: "required",
+    videoIds: [ROUTE_VIDEOS.granvilleEb.id],
     positions: [
       NO_1_GRANVILLE_W,
       [49.16279, -123.18107],
@@ -86,6 +88,7 @@ export const GRANVILLE = [
     description: "greenway to railway split",
     type: "painted",
     oneWay: "required",
+    videoIds: [ROUTE_VIDEOS.granvilleEb.id],
     positions: [
       RAILWAY_GREENWAY_GRANVILLE_S,
       [49.1628, -123.17003],
@@ -99,6 +102,7 @@ export const GRANVILLE = [
     description: "railway split to continue eb",
     type: "shared",
     oneWay: "required",
+    videoIds: [ROUTE_VIDEOS.granvilleEb.id],
     positions: [
       RAILWAY_GRANVILLE_NW,
       RAILWAY_GRANVILLE_MIDDLE,
@@ -120,7 +124,7 @@ export const GRANVILLE = [
     description: "eb: railway to lynas",
     type: "painted",
     oneWay: "required",
-    videoIds: [ROUTE_VIDEOS.railwayNb.id],
+    videoIds: [ROUTE_VIDEOS.granvilleEb.id, ROUTE_VIDEOS.railwayNb.id],
     videoIdsEndAtEnd: [ROUTE_VIDEOS.railwayNb.id],
     positions: [
       RAILWAY_GRANVILLE_SE,
@@ -138,6 +142,7 @@ export const GRANVILLE = [
     description: "primary eb: from lynas",
     type: "painted",
     oneWay: "required",
+    videoIds: [ROUTE_VIDEOS.granvilleEb.id],
     positions: [
       LYNAS_GRANVILLE_S,
       [49.16264, -123.15885],

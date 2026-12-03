@@ -1146,6 +1146,12 @@ export const ROUTE_VIDEOS = {
     date: new Date("Aug 29 2025"),
     minutes: 1,
   },
+  granvilleEb: {
+    id: "bLw-bEamcXs",
+    tlId: "WbWfaPGnxNY",
+    date: new Date("Nov 26 2026"),
+    minutes: 14,
+  },
   granvilleWb: {
     id: "b9eFnAItgIo",
     tlId: "aKPBmrm6brE",
