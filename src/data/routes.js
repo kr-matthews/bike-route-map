@@ -19,6 +19,7 @@ export const ROUTES = {
   first2nd: {
     name: "1st/2nd St",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643961],
     legs: [
       {
         videos: {
@@ -39,6 +40,7 @@ export const ROUTES = {
   third: {
     name: "3rd",
     regions: [REGIONS.vancouver],
+    osmRelations: [11036159],
     legs: [
       {
         videos: {
@@ -52,6 +54,7 @@ export const ROUTES = {
   thirdNv: {
     name: "3rd St",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643970],
     legs: [
       {
         videos: {
@@ -66,6 +69,7 @@ export const ROUTES = {
   fourth: {
     name: "4th",
     regions: [REGIONS.vancouver],
+    osmRelations: [17378286],
     legs: [
       {
         videos: {
@@ -80,6 +84,7 @@ export const ROUTES = {
   fourthNV: {
     name: "4th St",
     regions: [REGIONS.northVancouver],
+    osmRelations: [2236818],
     legs: [
       {
         videos: {
@@ -94,6 +99,7 @@ export const ROUTES = {
   tenth: {
     name: "10th",
     regions: [REGIONS.vancouver],
+    osmRelations: [160978],
     legs: [
       {
         videos: {
@@ -108,6 +114,7 @@ export const ROUTES = {
   fourteenth: {
     name: "14th",
     regions: [REGIONS.vancouver],
+    osmRelations: [9133278],
     legs: [
       {
         videos: {
@@ -134,6 +141,7 @@ export const ROUTES = {
     name: "14th Ave Gap",
     isGap: true,
     regions: [REGIONS.vancouver],
+    osmRelations: [19580831],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.fourteenthGapWb } }],
     notes:
       "The city intends to fill this gap eventually, but the exact route is not clear. You cannot cross Knight St at 14th. Using/crossing Kingsway is uncomfortable, but you can time the lights to do it when traffic isn't moving; or use 15th Ave and St George St, but you'll have to dismount briefly going eastbound.",
@@ -141,12 +149,14 @@ export const ROUTES = {
   fifteenth: {
     name: "15th St",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643959],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.fifteenthEb } }],
     notes: "Flat, but traffic volumes can get uncomfortably high at times.",
   },
   sixteenth: {
     name: "16th Ave",
     regions: [REGIONS.ubc],
+    osmRelations: [14923629],
     legs: [
       {
         videos: {
@@ -161,6 +171,7 @@ export const ROUTES = {
   seventeenthNv: {
     name: "17th St",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643960],
     legs: [
       {
         videos: {
@@ -175,6 +186,7 @@ export const ROUTES = {
   twentySecond: {
     name: "22nd Ave",
     regions: [REGIONS.vancouver],
+    osmRelations: [1657484],
     legs: [
       {
         videos: {
@@ -189,6 +201,7 @@ export const ROUTES = {
   twentySeventh29th: {
     name: "27th St/29th St",
     regions: [REGIONS.northVancouver],
+    osmRelations: [6408293, 6408285],
     legs: [
       {
         videos: {
@@ -201,6 +214,7 @@ export const ROUTES = {
   twentyNinth: {
     name: "29th",
     regions: [REGIONS.vancouver],
+    osmRelations: [1203320],
     legs: [
       {
         videos: {
@@ -215,6 +229,7 @@ export const ROUTES = {
   fortyFifth: {
     name: "45th",
     regions: [REGIONS.vancouver],
+    osmRelations: [1618776],
     legs: [
       {
         videos: {
@@ -229,6 +244,7 @@ export const ROUTES = {
   sixtySeventh: {
     name: "67th",
     regions: [REGIONS.vancouver],
+    osmRelations: [1620916],
     legs: [
       {
         videos: {
@@ -243,6 +259,7 @@ export const ROUTES = {
   acadia: {
     name: "Acadia Rd",
     regions: [REGIONS.ubc],
+    osmRelations: [14919564],
     legs: [
       {
         videos: {
@@ -256,6 +273,7 @@ export const ROUTES = {
   adanac: {
     name: "Adanac",
     regions: [REGIONS.vancouver],
+    osmRelations: [161175],
     legs: [
       {
         videos: {
@@ -270,6 +288,7 @@ export const ROUTES = {
   agnes: {
     name: "Agnes St",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18549856],
     legs: [
       {
         videos: {
@@ -285,6 +304,7 @@ export const ROUTES = {
     name: "Agronomy Rd/Toronto Rd",
     shortName: "Agronomy/Toronto",
     regions: [REGIONS.ubc],
+    osmRelations: [14906525, 14923619, 14923616],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.agronomyEb } }],
     notes:
       "Flat and relatively quiet. It's easy to miss the turn onto Western Pkwy.",
@@ -292,6 +312,7 @@ export const ROUTES = {
   alberni: {
     name: "Alberni St",
     regions: [REGIONS.vancouver],
+    osmRelations: [1620207],
     legs: [
       {
         videos: {
@@ -306,6 +327,7 @@ export const ROUTES = {
   alder: {
     name: "Alder",
     regions: [REGIONS.vancouver],
+    osmRelations: [9133279],
     legs: [
       {
         videos: {
@@ -320,6 +342,7 @@ export const ROUTES = {
     name: "Alderbridge Way Path",
     shortName: "Alderbridge Path",
     regions: [REGIONS.richmond],
+    osmRelations: [18540931],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.alderbridgeWb } }],
     notes:
       "Very flat. For some reason there's a short gap right in the middle which is just a narrow muddy desire path. Lots of pedestrians using the west portion.",
@@ -327,6 +350,7 @@ export const ROUTES = {
   alexander: {
     name: "Alexander",
     regions: [REGIONS.vancouver],
+    osmRelations: [8377556],
     legs: [
       {
         videos: {
@@ -341,6 +365,7 @@ export const ROUTES = {
   alexFraserBridge: {
     name: "Alex Fraser Bridge",
     regions: [REGIONS.richmond, REGIONS.delta],
+    osmRelations: [19354182],
     legs: [
       {
         videos: {
@@ -361,6 +386,7 @@ export const ROUTES = {
   alpha: {
     name: "Alpha Ave",
     regions: [REGIONS.burnaby],
+    osmRelations: [18762028],
     legs: [
       {
         videos: {
@@ -375,6 +401,7 @@ export const ROUTES = {
   arbutusGreenway: {
     name: "Arbutus Greenway",
     regions: [REGIONS.vancouver],
+    osmRelations: [11062413],
     legs: [
       { videos: { northbound: ROUTE_VIDEOS.arbutusGreenwayNb } },
       {
@@ -396,6 +423,7 @@ export const ROUTES = {
     name: "Arthur Laing Bridge",
     // shortName: "Arthur Laing B.",
     regions: [REGIONS.vancouver, REGIONS.richmond],
+    osmRelations: [18549656],
     legs: [
       {
         name: "Via west ramps",
@@ -417,6 +445,7 @@ export const ROUTES = {
   balaclava: {
     name: "Balaclava",
     regions: [REGIONS.vancouver],
+    osmRelations: [164329],
     legs: [
       {
         videos: {
@@ -431,6 +460,7 @@ export const ROUTES = {
   barnet: {
     name: "Barnet Hwy",
     regions: [REGIONS.burnaby, REGIONS.portMoody],
+    osmRelations: [3108351],
     legs: [
       {
         videos: {
@@ -450,6 +480,7 @@ export const ROUTES = {
       REGIONS.newWestminster,
       REGIONS.surrey,
     ],
+    osmRelations: [164401], // confusing
     legs: [
       {
         name: "Vancouver",
@@ -515,6 +546,7 @@ export const ROUTES = {
   beatty: {
     name: "Beatty St",
     regions: [REGIONS.vancouver],
+    osmRelations: [1620208],
     legs: [
       {
         videos: {
@@ -536,6 +568,7 @@ export const ROUTES = {
   bellevue: {
     name: "Bellevue Ave",
     regions: [REGIONS.westVancouver],
+    osmRelations: [11737899], // needs improving
     legs: [
       {
         videos: {
@@ -550,6 +583,7 @@ export const ROUTES = {
   bewickeGreenway: {
     name: "Bewicke Greenway",
     regions: [REGIONS.northVancouver],
+    osmRelations: [5824899],
     legs: [
       {
         videos: {
@@ -570,6 +604,7 @@ export const ROUTES = {
   bigBendPath: {
     name: "Big Bend Path",
     regions: [REGIONS.burnaby],
+    osmRelations: [],
     legs: [
       { videos: { southbound: ROUTE_VIDEOS.bigBendSb } },
       {
@@ -583,6 +618,7 @@ export const ROUTES = {
   blanca: {
     name: "Blanca St",
     regions: [REGIONS.vancouver],
+    osmRelations: [15342615],
     legs: [
       {
         videos: {
@@ -597,6 +633,7 @@ export const ROUTES = {
   boundary: {
     name: "Boundary Trail",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18549848],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.boundaryTrailSb } }],
     notes:
       "Very flat. It's not clear how far north the trail extends; it becomes covered in vines and looks abandoned.",
@@ -604,6 +641,7 @@ export const ROUTES = {
   boyd: {
     name: "Boyd St",
     regions: [REGIONS.newWestminster],
+    osmRelations: [3898584],
     legs: [
       {
         videos: {
@@ -625,6 +663,7 @@ export const ROUTES = {
   boydTrail: {
     name: "Boyd St Trail",
     regions: [REGIONS.newWestminster],
+    osmRelations: [3898584],
     legs: [
       {
         videos: {
@@ -644,6 +683,7 @@ export const ROUTES = {
   bridgeportTrail: {
     name: "Bridgeport Trail",
     regions: [REGIONS.richmond],
+    osmRelations: [18545478],
     legs: [
       {
         videos: {
@@ -658,6 +698,7 @@ export const ROUTES = {
   broadwayBurnaby: {
     name: "Broadway (Burnaby)",
     regions: [REGIONS.burnaby],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -673,6 +714,7 @@ export const ROUTES = {
     name: "Brunette Fraser Regional Greenway",
     shortName: "Brunette Fraser Gr.",
     regions: [REGIONS.burnaby, REGIONS.newWestminster],
+    osmRelations: [2658946],
     legs: [
       { videos: { southbound: ROUTE_VIDEOS.brunetteFraserSb } },
       {
@@ -686,6 +728,7 @@ export const ROUTES = {
   burnaby: {
     name: "Burnaby",
     regions: [REGIONS.vancouver],
+    osmRelations: [12025633],
     legs: [
       {
         videos: {
@@ -701,6 +744,7 @@ export const ROUTES = {
     name: "Burnaby Lake Overpass",
     shortName: "Burnaby L. Overpass",
     regions: [REGIONS.burnaby],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -715,6 +759,7 @@ export const ROUTES = {
     name: "Burnaby Mountain Parkway",
     shortName: "Burnaby Mtn Pkwy",
     regions: [REGIONS.burnaby],
+    osmRelations: [3070990],
     legs: [
       {
         videos: {
@@ -730,6 +775,7 @@ export const ROUTES = {
     name: "Burnaby Mountain Urban Trail",
     shortName: "Burnaby Mtn Trail",
     regions: [REGIONS.burnaby],
+    osmRelations: [277225],
     legs: [
       {
         videos: { northbound: ROUTE_VIDEOS.burnabyMtnUrbanTrailNb },
@@ -741,6 +787,7 @@ export const ROUTES = {
   burrard: {
     name: "Burrard St",
     regions: [REGIONS.vancouver],
+    osmRelations: [1675375],
     legs: [
       {
         videos: {
@@ -762,6 +809,7 @@ export const ROUTES = {
   bute: {
     name: "Bute",
     regions: [REGIONS.vancouver],
+    osmRelations: [13704578],
     legs: [
       {
         videos: {
@@ -777,6 +825,7 @@ export const ROUTES = {
     name: "Byrne Creek Urban Trail",
     shortName: "Byrne Creek Trail",
     regions: [REGIONS.burnaby],
+    osmRelations: [2588964],
     legs: [
       { videos: { westbound: ROUTE_VIDEOS.byrneCreekWb } },
       {
@@ -798,6 +847,7 @@ export const ROUTES = {
   cambie: {
     name: "Cambie St",
     regions: [REGIONS.vancouver],
+    osmRelations: [1657277],
     legs: [
       {
         videos: {
@@ -817,6 +867,7 @@ export const ROUTES = {
     name: "Cambie St (Gastown)",
     shortName: "Cambie (Gastown)",
     regions: [REGIONS.vancouver],
+    osmRelations: [18153798],
     isOneWay: true,
     legs: [
       {
@@ -828,6 +879,7 @@ export const ROUTES = {
   cambieBridge: {
     name: "Cambie Bridge",
     regions: [REGIONS.vancouver],
+    osmRelations: [4832929],
     legs: [
       {
         videos: {
@@ -849,6 +901,7 @@ export const ROUTES = {
   canadaLine: {
     name: "Canada Line Path",
     regions: [REGIONS.vancouver, REGIONS.richmond],
+    osmRelations: [2781661, 2781664, 2781661],
     legs: [
       {
         videos: {
@@ -875,6 +928,7 @@ export const ROUTES = {
     name: "Capilano Rd",
     isIncomplete: true,
     regions: [REGIONS.northVancouver],
+    osmRelations: [5824763],
     legs: [{ videos: {} }],
     notes:
       "A long steep hill up to Grouse Mountain. Unfortunately the painted lane frequently disappears. It extends north of the Trans-Canada Highway, but I have not mapped that. For the mapped portion, the painted lanes are beside the curb.",
@@ -882,6 +936,7 @@ export const ROUTES = {
   cardero: {
     name: "Cardero",
     regions: [REGIONS.vancouver],
+    osmRelations: [964263],
     legs: [
       {
         videos: {
@@ -896,6 +951,7 @@ export const ROUTES = {
   cariboo: {
     name: "Cariboo",
     regions: [REGIONS.burnaby],
+    osmRelations: [2585130],
     legs: [
       {
         videos: {
@@ -910,6 +966,7 @@ export const ROUTES = {
   carnarvon: {
     name: "Carnarvon St",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18612412],
     legs: [
       {
         videos: {
@@ -924,6 +981,7 @@ export const ROUTES = {
   carrall: {
     name: "Carrall",
     regions: [REGIONS.vancouver],
+    osmRelations: [1618772],
     legs: [
       {
         videos: {
@@ -938,6 +996,7 @@ export const ROUTES = {
   cassiar: {
     name: "Cassiar",
     regions: [REGIONS.vancouver],
+    osmRelations: [161188],
     legs: [
       {
         videos: {
@@ -952,6 +1011,7 @@ export const ROUTES = {
   caulfeild: {
     name: "Caulfeild",
     regions: [REGIONS.westVancouver],
+    osmRelations: [11737899],
     legs: [
       {
         name: "West branch",
@@ -968,6 +1028,7 @@ export const ROUTES = {
     name: "Central Park Perimeter Trail",
     shortName: "Central Park Perim.",
     regions: [REGIONS.burnaby],
+    osmRelations: [17488381],
     legs: [
       {
         videos: { clockwise: ROUTE_VIDEOS.centralParkPerimeterTrailCw },
@@ -980,6 +1041,7 @@ export const ROUTES = {
     name: "Central Valley Greenway",
     shortName: "Central Valley Gr.",
     regions: [REGIONS.vancouver, REGIONS.burnaby, REGIONS.newWestminster],
+    osmRelations: [164037],
     legs: [
       {
         name: "Vancouver",
@@ -1014,6 +1076,7 @@ export const ROUTES = {
     name: "Champlain Heights Gap",
     isGap: true,
     regions: [REGIONS.vancouver],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -1028,6 +1091,7 @@ export const ROUTES = {
   chancellor: {
     name: "Chancellor Blvd",
     regions: [REGIONS.ubc],
+    osmRelations: [14956280],
     legs: [
       {
         videos: {
@@ -1042,6 +1106,7 @@ export const ROUTES = {
   chesterfield: {
     name: "Chesterfield Ave",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643964],
     legs: [
       {
         videos: {
@@ -1056,6 +1121,7 @@ export const ROUTES = {
   chilco: {
     name: "Chilco",
     regions: [REGIONS.vancouver],
+    osmRelations: [964262],
     legs: [
       {
         videos: {
@@ -1069,6 +1135,7 @@ export const ROUTES = {
   columbia: {
     name: "Columbia",
     regions: [REGIONS.vancouver],
+    osmRelations: [1657354],
     legs: [{ videos: { northbound: ROUTE_VIDEOS.columbiaNb } }],
     notes:
       "A wide industrial road which is not clearly marked as a bike route, nor very useful given Ontario and Yukon nearby.",
@@ -1076,6 +1143,7 @@ export const ROUTES = {
   comoxHelmcken: {
     name: "Comox Helmcken",
     regions: [REGIONS.vancouver],
+    osmRelations: [1657426],
     legs: [
       {
         videos: {
@@ -1090,6 +1158,7 @@ export const ROUTES = {
   cprTrail: {
     name: "CPR Trail",
     regions: [REGIONS.pittMeadows],
+    osmRelations: [1538414, 2561854],
     legs: [
       {
         videos: {
@@ -1103,6 +1172,7 @@ export const ROUTES = {
   crabappleRidge: {
     name: "Crabapple Ridge",
     regions: [REGIONS.richmond],
+    osmRelations: [2781667],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.crabappleSb } }],
     notes:
       "Very flat, and also very hard to follow the almost 30 turns you need to make. The indirectness adds about 2km of distance. It's not entirely clear where the route ends in Steveston.",
@@ -1110,6 +1180,7 @@ export const ROUTES = {
   crosscutBridge: {
     name: "Crosscut Bridge",
     regions: [REGIONS.northVancouver],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -1124,6 +1195,7 @@ export const ROUTES = {
   crosstownRichmond: {
     name: "Crosstown",
     regions: [REGIONS.richmond],
+    osmRelations: [17485046],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.crosstownRichmondWb } }],
     notes:
       "Very flat, but lots of turns so easy to get lost. The only reasonable route it connects to is Railway Greenway.",
@@ -1132,6 +1204,7 @@ export const ROUTES = {
     name: "Crosstown Greenway",
     shortName: "Crosstown Gr.",
     regions: [REGIONS.newWestminster],
+    osmRelations: [154063],
     legs: [
       {
         videos: {
@@ -1154,6 +1227,7 @@ export const ROUTES = {
   cypress: {
     name: "Cypress",
     regions: [REGIONS.vancouver],
+    osmRelations: [164319],
     legs: [
       {
         videos: {
@@ -1169,6 +1243,7 @@ export const ROUTES = {
     name: "Deer Lake Parkway Urban Trail",
     shortName: "Deer Lake Pkwy T.",
     regions: [REGIONS.burnaby],
+    osmRelations: [2585118],
     legs: [
       {
         videos: {
@@ -1182,6 +1257,7 @@ export const ROUTES = {
   drake: {
     name: "Drake",
     regions: [REGIONS.vancouver],
+    osmRelations: [1675376],
     legs: [
       // {
       //   videos: {},
@@ -1197,6 +1273,7 @@ export const ROUTES = {
   drummond: {
     name: "Drummond's Walk",
     regions: [REGIONS.burnaby],
+    osmRelations: [2660542],
     legs: [
       {
         name: "Section above train tracks",
@@ -1213,6 +1290,7 @@ export const ROUTES = {
   dumfries: {
     name: "Dumfries",
     regions: [REGIONS.vancouver],
+    osmRelations: [2573600],
     legs: [
       {
         videos: {
@@ -1227,6 +1305,7 @@ export const ROUTES = {
   dunbar: {
     name: "Dunbar St",
     regions: [REGIONS.vancouver],
+    osmRelations: [5813413],
     legs: [
       {
         videos: {
@@ -1241,6 +1320,7 @@ export const ROUTES = {
   dunsmuir: {
     name: "Dunsmuir",
     regions: [REGIONS.vancouver],
+    osmRelations: [1620209],
     legs: [
       {
         videos: {
@@ -1256,6 +1336,7 @@ export const ROUTES = {
     name: "Dunsmuir St/Melville St/Pender St",
     shortName: "Dunsmuir/Melville",
     regions: [REGIONS.vancouver],
+    osmRelations: [17532967, 1657375],
     isOneWay: true,
     legs: [{ videos: { westbound: ROUTE_VIDEOS.lionsGateBridgeNb } }],
     notes:
@@ -1264,6 +1345,7 @@ export const ROUTES = {
   eastMall: {
     name: "East Mall",
     regions: [REGIONS.ubc],
+    osmRelations: [14919079],
     legs: [
       {
         videos: {
@@ -1278,6 +1360,7 @@ export const ROUTES = {
   eastsideCrosscut: {
     name: "Eastside Crosscut",
     regions: [REGIONS.vancouver],
+    osmRelations: [16409051],
     legs: [
       {
         name: "Phase 1 - North of CVG",
@@ -1290,6 +1373,7 @@ export const ROUTES = {
   edmonds: {
     name: "Edmonds",
     regions: [REGIONS.burnaby],
+    osmRelations: [],
     legs: [
       {
         name: "Sample's Path",
@@ -1315,6 +1399,7 @@ export const ROUTES = {
   ewen: {
     name: "Ewen Ave Greenway",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18549842],
     legs: [
       {
         videos: {
@@ -1329,6 +1414,7 @@ export const ROUTES = {
   ferguson: {
     name: "Ferguson Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [18591682],
     legs: [
       {
         videos: {
@@ -1343,6 +1429,7 @@ export const ROUTES = {
   fergusonPath: {
     name: "Ferguson Rd Path",
     regions: [REGIONS.richmond],
+    osmRelations: [18591682],
     legs: [
       {
         videos: {
@@ -1357,6 +1444,7 @@ export const ROUTES = {
   forbesEsplanade: {
     name: "Forbes/Esplanade",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643968],
     legs: [
       {
         videos: {
@@ -1371,6 +1459,7 @@ export const ROUTES = {
   francesUnion: {
     name: "Frances Union",
     regions: [REGIONS.burnaby],
+    osmRelations: [2585093],
     legs: [
       {
         videos: {
@@ -1392,6 +1481,7 @@ export const ROUTES = {
     name: "Fraser Foreshore Urban Trail",
     shortName: "Fraser Foreshore T.",
     regions: [REGIONS.burnaby],
+    osmRelations: [12432254],
     legs: [
       {
         videos: {
@@ -1406,6 +1496,7 @@ export const ROUTES = {
   fraserRiverTrail: {
     name: "Fraser River Trail",
     regions: [REGIONS.vancouver],
+    osmRelations: [11062414],
     legs: [
       {
         name: "Southlands",
@@ -1437,6 +1528,7 @@ export const ROUTES = {
   fraserwoodTrail: {
     name: "Fraserwood Trail",
     regions: [REGIONS.richmond],
+    osmRelations: [18549663],
     legs: [{ videos: {} }],
     notes: "Quite narrow at times but very flat. The east portion is gravel.",
   },
@@ -1444,6 +1536,7 @@ export const ROUTES = {
     name: "Freeway Trail/Avalon Trail",
     shortName: "Freeway/Avalon Trail",
     regions: [REGIONS.burnaby],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -1457,6 +1550,7 @@ export const ROUTES = {
   gaglardi: {
     name: "Gaglardi Way",
     regions: [REGIONS.burnaby],
+    osmRelations: [3070991],
     legs: [
       {
         videos: {
@@ -1471,6 +1565,7 @@ export const ROUTES = {
   gardenCity: {
     name: "Garden City Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [2781662],
     legs: [
       {
         videos: {
@@ -1489,12 +1584,14 @@ export const ROUTES = {
   gatensbury: {
     name: "Gatensbury St/Rd",
     regions: [REGIONS.portMoody, REGIONS.coquitlam],
+    osmRelations: [1758460],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.gatensburySb } }],
     notes: "The north winding part is a very very steep hill.",
   },
   georgia: {
     name: "Georgia St",
     regions: [REGIONS.vancouver],
+    osmRelations: [4793637],
     legs: [
       {
         videos: {
@@ -1509,6 +1606,7 @@ export const ROUTES = {
   gilbert: {
     name: "Gilbert Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [2781706],
     legs: [
       {
         videos: {
@@ -1529,6 +1627,7 @@ export const ROUTES = {
   gladstone: {
     name: "Gladstone",
     regions: [REGIONS.vancouver],
+    osmRelations: [161626],
     legs: [
       {
         videos: {
@@ -1543,6 +1642,7 @@ export const ROUTES = {
   glenlyon: {
     name: "Glenlyon Urban Trail",
     regions: [REGIONS.burnaby],
+    osmRelations: [2585209],
     legs: [
       {
         videos: {
@@ -1557,6 +1657,7 @@ export const ROUTES = {
   goldenEars: {
     name: "Golden Ears Bridge",
     regions: [REGIONS.langley, REGIONS.mapleRidge],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -1571,6 +1672,7 @@ export const ROUTES = {
   grandBlvd: {
     name: "Grand Blvd",
     regions: [REGIONS.northVancouver],
+    osmRelations: [6408400],
     legs: [
       {
         name: "Former one-way paths in the interior of the park",
@@ -1592,6 +1694,7 @@ export const ROUTES = {
     name: "Grant McConachie Way",
     shortName: "Grant McConachie",
     regions: [REGIONS.richmond],
+    osmRelations: [18549657],
     legs: [
       {
         videos: {
@@ -1606,6 +1709,7 @@ export const ROUTES = {
   granville: {
     name: "Granville Ave",
     regions: [REGIONS.richmond],
+    osmRelations: [2781668],
     legs: [
       {
         videos: {
@@ -1624,6 +1728,7 @@ export const ROUTES = {
   granvilleConnector: {
     name: "Granville Connector",
     regions: [REGIONS.vancouver],
+    osmRelations: [19462762],
     legs: [
       {
         videos: {
@@ -1657,6 +1762,7 @@ export const ROUTES = {
   grauer: {
     name: "Grauer Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [18549651],
     legs: [
       {
         videos: {
@@ -1670,6 +1776,7 @@ export const ROUTES = {
   greenNecklace: {
     name: "Green Necklace",
     regions: [REGIONS.northVancouver],
+    osmRelations: [20294327],
     legs: [
       {
         videos: {
@@ -1683,6 +1790,7 @@ export const ROUTES = {
   guildford: {
     name: "Guildford Way",
     regions: [REGIONS.portMoody, REGIONS.coquitlam],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -1697,6 +1805,7 @@ export const ROUTES = {
   haro: {
     name: "Haro",
     regions: [REGIONS.vancouver],
+    osmRelations: [1657398],
     legs: [
       {
         videos: {
@@ -1710,6 +1819,7 @@ export const ROUTES = {
   hastingsPark: {
     name: "Hastings Park",
     regions: [REGIONS.vancouver],
+    osmRelations: [5363236],
     legs: [
       {
         name: "Windermere <-> Portside",
@@ -1742,6 +1852,7 @@ export const ROUTES = {
   heather: {
     name: "Heather",
     regions: [REGIONS.vancouver],
+    osmRelations: [161627],
     legs: [
       {
         videos: {
@@ -1769,6 +1880,7 @@ export const ROUTES = {
   highbury: {
     name: "Highbury St",
     regions: [REGIONS.vancouver],
+    osmRelations: [17539603],
     legs: [
       {
         videos: {
@@ -1783,6 +1895,7 @@ export const ROUTES = {
   highlandParkLine: {
     name: "Highland Park Line",
     regions: [REGIONS.burnaby],
+    osmRelations: [2588809],
     legs: [
       {
         videos: {
@@ -1797,6 +1910,7 @@ export const ROUTES = {
   hillcrest: {
     name: "Hillcrest",
     regions: [REGIONS.vancouver],
+    osmRelations: [1618773],
     legs: [
       {
         videos: {
@@ -1811,6 +1925,7 @@ export const ROUTES = {
   homer: {
     name: "Homer St",
     regions: [REGIONS.vancouver],
+    osmRelations: [1620211],
     isOneWay: true,
     legs: [{ videos: { northbound: ROUTE_VIDEOS.homerNb } }],
     notes:
@@ -1819,6 +1934,7 @@ export const ROUTES = {
   hornby: {
     name: "Hornby",
     regions: [REGIONS.vancouver],
+    osmRelations: [1620212],
     legs: [
       {
         videos: {
@@ -1833,6 +1949,7 @@ export const ROUTES = {
   horseshoeBay: {
     name: "Horseshoe Bay Dr",
     regions: [REGIONS.westVancouver],
+    osmRelations: [1158995],
     legs: [
       {
         videos: {
@@ -1847,6 +1964,7 @@ export const ROUTES = {
   howes: {
     name: "Howes St",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18549843],
     legs: [
       {
         videos: {
@@ -1862,6 +1980,7 @@ export const ROUTES = {
     name: "Imperial Dr",
     isGap: true,
     regions: [REGIONS.vancouver],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -1875,6 +1994,7 @@ export const ROUTES = {
   imperialLandingTrail: {
     name: "Imperial Landing Trail",
     regions: [REGIONS.richmond],
+    osmRelations: [2588493],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.imperialLandingWb } }],
     notes: "A flat shared use path which varies a lot in width.",
   },
@@ -1882,6 +2002,7 @@ export const ROUTES = {
     name: "Imperial Trail/Powerline Trail",
     shortName: "Imperial/Powerline",
     regions: [REGIONS.ubc],
+    osmRelations: [14923754],
     legs: [
       {
         videos: {
@@ -1896,6 +2017,7 @@ export const ROUTES = {
   inglis: {
     name: "Inglis Dr",
     regions: [REGIONS.richmond],
+    osmRelations: [9],
     legs: [
       {
         videos: {
@@ -1910,6 +2032,7 @@ export const ROUTES = {
   inverness: {
     name: "Inverness",
     regions: [REGIONS.vancouver],
+    osmRelations: [164343],
     legs: [
       {
         videos: {
@@ -1924,6 +2047,7 @@ export const ROUTES = {
   jonesMahon: {
     name: "Jones/Mahon",
     regions: [REGIONS.northVancouver],
+    osmRelations: [5370930, 20294310],
     legs: [
       {
         videos: {
@@ -1943,6 +2067,7 @@ export const ROUTES = {
   keefer: {
     name: "Keefer",
     regions: [REGIONS.vancouver],
+    osmRelations: [1618774],
     legs: [
       {
         videos: {
@@ -1957,6 +2082,7 @@ export const ROUTES = {
   eKeith: {
     name: "E Keith Rd",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1618774],
     isIncomplete: true,
     legs: [
       {
@@ -1973,6 +2099,7 @@ export const ROUTES = {
   wKeith13th: {
     name: "W Keith Rd/13th St",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1618774, 1643958],
     legs: [
       {
         videos: {
@@ -1988,6 +2115,7 @@ export const ROUTES = {
     name: "Kensington Urban Trail",
     shortName: "Kensington Trail",
     regions: [REGIONS.burnaby],
+    osmRelations: [2588961],
     legs: [
       {
         videos: {
@@ -2002,6 +2130,7 @@ export const ROUTES = {
   kent: {
     name: "Kent",
     regions: [REGIONS.vancouver],
+    osmRelations: [161631],
     legs: [
       {
         videos: {
@@ -2022,6 +2151,7 @@ export const ROUTES = {
   kerr: {
     name: "Kerr St",
     regions: [REGIONS.vancouver],
+    osmRelations: [5830700],
     legs: [
       {
         videos: {
@@ -2036,6 +2166,7 @@ export const ROUTES = {
   killarney: {
     name: "Killarney",
     regions: [REGIONS.vancouver],
+    osmRelations: [5704965],
     legs: [
       {
         videos: {
@@ -2050,6 +2181,7 @@ export const ROUTES = {
   kingEdward: {
     name: "King Edward Ave",
     regions: [REGIONS.vancouver],
+    osmRelations: [17174582],
     legs: [
       {
         name: "Between Dunbar & Cypress",
@@ -2071,6 +2203,7 @@ export const ROUTES = {
   kingEdwardSt: {
     name: "King Edward St",
     regions: [REGIONS.coquitlam],
+    osmRelations: [3250949],
     legs: [
       {
         name: "MUP",
@@ -2087,6 +2220,7 @@ export const ROUTES = {
   kingswayPortCoquitlam: {
     name: "Kingsway Ave",
     regions: [REGIONS.portCoquitlam],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -2101,6 +2235,7 @@ export const ROUTES = {
   knightStreetBridge: {
     name: "Knight Street Bridge",
     regions: [REGIONS.vancouver, REGIONS.richmond],
+    osmRelations: [5830723],
     legs: [
       {
         name: "between Inverness and Bridgeport Rd",
@@ -2120,12 +2255,14 @@ export const ROUTES = {
   lakeCity: {
     name: "Lake City Way",
     regions: [REGIONS.burnaby],
+    osmRelations: [],
     legs: [{ videos: { northbound: ROUTE_VIDEOS.lakeCityNb } }],
     notes: "Half flat low-traffic MUP, half wide hilly industrial road.",
   },
   lakes: {
     name: "Lakes",
     regions: [REGIONS.burnaby],
+    osmRelations: [1568694],
     legs: [{ videos: { northbound: ROUTE_VIDEOS.lakesNb } }],
     notes:
       "Multiple steep hills. The portion along Sperling varies a lot but is overall quite bad. You can skip part of Sperling by using the path along Kensington. A new pedestrian/cyclist overpass of the Trans-Canada Highway is being built just to the east of this.",
@@ -2133,6 +2270,7 @@ export const ROUTES = {
   lakewood: {
     name: "Lakewood",
     regions: [REGIONS.vancouver],
+    osmRelations: [161181],
     legs: [
       {
         videos: {
@@ -2148,6 +2286,7 @@ export const ROUTES = {
     name: "Lansdowne Rd/Hollybridge Way Path",
     shortName: "Lansdowne Rd Path",
     regions: [REGIONS.richmond],
+    osmRelations: [18540974],
     legs: [
       {
         videos: {
@@ -2161,6 +2300,7 @@ export const ROUTES = {
   larson: {
     name: "Larson",
     regions: [REGIONS.northVancouver],
+    osmRelations: [2236819],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.larsonEb } }],
     notes: "A busy road on a hill with inconsistent infrastructure.",
   },
@@ -2168,6 +2308,7 @@ export const ROUTES = {
     name: "Lions Gate Bridge & Stanley Park Causeway",
     shortName: "Lions Gate Bridge",
     regions: [REGIONS.vancouver, REGIONS.westVancouver],
+    osmRelations: [3928567],
     legs: [
       {
         videos: {
@@ -2182,6 +2323,7 @@ export const ROUTES = {
   lionsGateVillage: {
     name: "Lions Gate Village",
     regions: [REGIONS.northVancouver],
+    osmRelations: [],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.lionsGateVillageSb } }],
     notes:
       "A connection between the Lions Gate Bridge and Capilano Rd. There are sharrows on the ground, but no signs directing you toward any destination so you'll likely miss the shared use path in the middle.",
@@ -2190,6 +2332,7 @@ export const ROUTES = {
     name: "London/Dublin Greenway",
     shortName: "London/Dublin Gr.",
     regions: [REGIONS.newWestminster],
+    osmRelations: [1209466],
     legs: [
       {
         videos: {
@@ -2210,6 +2353,7 @@ export const ROUTES = {
   lougheed: {
     name: "Lougheed Hwy",
     regions: [REGIONS.burnaby, REGIONS.coquitlam],
+    osmRelations: [3070992],
     isIncomplete: true,
     legs: [
       {
@@ -2233,6 +2377,7 @@ export const ROUTES = {
   lowLevel: {
     name: "Low Level Rd",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643968],
     legs: [
       {
         videos: {
@@ -2247,6 +2392,7 @@ export const ROUTES = {
   lynas: {
     name: "Lynas Ln",
     regions: [REGIONS.richmond],
+    osmRelations: [15323035],
     legs: [
       {
         videos: {
@@ -2261,6 +2407,7 @@ export const ROUTES = {
   lynnValley: {
     name: "Lynn Valley Rd",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643969],
     isIncomplete: true,
     legs: [{ videos: {} }],
     notes:
@@ -2269,6 +2416,7 @@ export const ROUTES = {
   mackay: {
     name: "MacKay",
     regions: [REGIONS.northVancouver],
+    osmRelations: [3930005],
     legs: [
       { videos: { northbound: ROUTE_VIDEOS.mackayNb } },
       {
@@ -2282,6 +2430,7 @@ export const ROUTES = {
   mainCotton: {
     name: "Main St/Cotton Rd",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643970],
     legs: [
       {
         videos: {
@@ -2297,6 +2446,7 @@ export const ROUTES = {
     name: "NW Marine",
     shortName: "NW Marine (UBC)",
     regions: [REGIONS.vancouver, REGIONS.ubc],
+    osmRelations: [14889335],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.nwMarineEb } }],
     notes:
       "A long steep hill up to UBC and a milder hill at the east end, but flat besides that. Quite uncomfortable. Much of the painted lanes are beside parked cars, sometimes perpendicular parking.",
@@ -2305,6 +2455,7 @@ export const ROUTES = {
     name: "SW Marine",
     shortName: "SW Marine (UBC)",
     regions: [REGIONS.vancouver, REGIONS.ubc],
+    osmRelations: [19843516, 164352],
     legs: [
       {
         videos: {
@@ -2320,6 +2471,7 @@ export const ROUTES = {
     name: "Marine Dr/3rd St (North Vancouver)",
     shortName: "Marine/3rd (NV)",
     regions: [REGIONS.northVancouver],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -2335,6 +2487,7 @@ export const ROUTES = {
     name: "Marine Dr (West Vancouver)",
     shortName: "Marine Dr (WV)",
     regions: [REGIONS.westVancouver],
+    osmRelations: [11737899],
     legs: [
       { videos: { westbound: ROUTE_VIDEOS.marineDrWb } },
       {
@@ -2365,6 +2518,7 @@ export const ROUTES = {
   marineWay: {
     name: "Marine Way",
     regions: [REGIONS.burnaby, REGIONS.vancouver],
+    osmRelations: [164352],
     legs: [
       {
         videos: {
@@ -2386,6 +2540,7 @@ export const ROUTES = {
     name: "Mary Hill Bypass",
     isIncomplete: true,
     regions: [REGIONS.coquitlam, REGIONS.portCoquitlam],
+    osmRelations: [3250950],
     legs: [
       {
         name: "Coquitlam River",
@@ -2402,6 +2557,7 @@ export const ROUTES = {
     name: "Masumi Mitsui Greenway",
     shortName: "Masumi Mitsui Gr.",
     regions: [REGIONS.vancouver],
+    osmRelations: [1618723],
     legs: [
       {
         videos: {
@@ -2417,6 +2573,7 @@ export const ROUTES = {
     name: "McDonald Beach Trail",
     shortName: "McDonald Beach T.",
     regions: [REGIONS.richmond],
+    osmRelations: [18549652],
     legs: [
       {
         videos: {
@@ -2431,6 +2588,7 @@ export const ROUTES = {
   metrotown: {
     name: "Metrotown",
     regions: [REGIONS.burnaby],
+    osmRelations: [2588922],
     legs: [
       {
         videos: {
@@ -2445,6 +2603,7 @@ export const ROUTES = {
   middleArm: {
     name: "Middle Arm Trail",
     regions: [REGIONS.richmond],
+    osmRelations: [2588496],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.middleArmEb } }],
     notes:
       "Very flat, but the surface varies a lot in quality and is often gravel. Confusingly, it's a dead-end shortly after Cambie Rd.",
@@ -2452,6 +2611,7 @@ export const ROUTES = {
   midtown: {
     name: "Midtown",
     regions: [REGIONS.vancouver, REGIONS.burnaby],
+    osmRelations: [17464217, 17464217],
     legs: [
       {
         name: "Vancouver",
@@ -2480,6 +2640,7 @@ export const ROUTES = {
   millenniumTrail: {
     name: "Millennium Trail",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18549858],
     legs: [
       {
         videos: {
@@ -2493,6 +2654,7 @@ export const ROUTES = {
   miller: {
     name: "Miller Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [18549655],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.millerWb } }],
     notes:
       "Very flat. The east portion is quite uncomfortable, especially eastbound.",
@@ -2500,6 +2662,7 @@ export const ROUTES = {
   minoru: {
     name: "Minoru Blvd",
     regions: [REGIONS.richmond],
+    osmRelations: [2781707],
     legs: [
       {
         videos: {
@@ -2513,6 +2676,7 @@ export const ROUTES = {
   mosaic: {
     name: "Mosaic",
     regions: [REGIONS.vancouver],
+    osmRelations: [161164],
     legs: [
       {
         videos: {
@@ -2527,6 +2691,7 @@ export const ROUTES = {
   mosquitoCreek: {
     name: "Mosquito Creek",
     regions: [REGIONS.northVancouver],
+    osmRelations: [],
     // isOneWay: true,
     isIncomplete: true,
     legs: [
@@ -2540,6 +2705,7 @@ export const ROUTES = {
   murray: {
     name: "Murray St",
     regions: [REGIONS.portMoody],
+    osmRelations: [],
     legs: [
       { name: "MUP", videos: { westbound: ROUTE_VIDEOS.guildfordMurrayWb } },
       {
@@ -2553,6 +2719,7 @@ export const ROUTES = {
   nanaimo: {
     name: "Nanaimo St",
     regions: [REGIONS.vancouver],
+    osmRelations: [16639283],
     legs: [
       {
         videos: {
@@ -2567,6 +2734,7 @@ export const ROUTES = {
   nelson: {
     name: "Nelson St",
     regions: [REGIONS.vancouver],
+    osmRelations: [15968021],
     isOneWay: true,
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.cambieBridgeNelsonSb } }],
     notes:
@@ -2575,6 +2743,7 @@ export const ROUTES = {
   nelsonAve: {
     name: "Nelson Ave Path",
     regions: [REGIONS.burnaby],
+    osmRelations: [],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.nelsonPathSb } }],
     notes:
       "Flat. Good access to Bonsor, but doesn't connect to any reasonable routes at the north end.",
@@ -2582,6 +2751,7 @@ export const ROUTES = {
   nicola: {
     name: "Nicola",
     regions: [REGIONS.vancouver],
+    osmRelations: [4793638],
     legs: [
       {
         videos: {
@@ -2596,6 +2766,7 @@ export const ROUTES = {
   no2: {
     name: "No. 2 Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [2781708],
     legs: [
       {
         name: "From/to Lynas Ln, via Westminster Hwy",
@@ -2619,6 +2790,7 @@ export const ROUTES = {
   no2Bridge: {
     name: "No. 2 Rd Bridge",
     regions: [REGIONS.richmond],
+    osmRelations: [],
     legs: [
       {
         name: "To/from Middle Arm Trail",
@@ -2638,6 +2810,7 @@ export const ROUTES = {
   no2Path: {
     name: "No. 2 Rd Path",
     regions: [REGIONS.richmond],
+    osmRelations: [18540935],
     legs: [
       {
         videos: {
@@ -2651,6 +2824,7 @@ export const ROUTES = {
   no3: {
     name: "No. 3 Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [18545585],
     legs: [
       {
         videos: {
@@ -2665,6 +2839,7 @@ export const ROUTES = {
   no6Path: {
     name: "No. 6 Rd Path",
     regions: [REGIONS.richmond],
+    osmRelations: [19202709],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.no6PathSb } }],
     notes:
       "A couple of brief shared use paths, which don't connect to each other, nor anything else really besides Westminster Hwy at the south end.",
@@ -2672,6 +2847,7 @@ export const ROUTES = {
   northSouth: {
     name: "North/South",
     regions: [REGIONS.burnaby],
+    osmRelations: [2588923],
     legs: [
       {
         videos: {
@@ -2686,6 +2862,7 @@ export const ROUTES = {
   nService: {
     name: "North Service Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [18549649],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.nServiceEb } }],
     notes:
       "Very flat. Probably the best way to approach the YVR terminal, from the shared use sidewalk on Templeton Station Rd.",
@@ -2694,6 +2871,7 @@ export const ROUTES = {
     name: "Oakland St/Burris St",
     shortName: "Oakland/Burris",
     regions: [REGIONS.burnaby],
+    osmRelations: [3108350],
     legs: [
       {
         videos: {
@@ -2708,6 +2886,7 @@ export const ROUTES = {
   oakridge: {
     name: "Oakridge Park",
     regions: [REGIONS.vancouver],
+    osmRelations: [20607609, 20631252],
     legs: [{ name: "Perimeter", videos: {} }],
     notes:
       "The perimeter of the re-developed mall includes bike lanes, though some sections are still under construction. They were meant to be bi-directional, but half appear to be one-way.",
@@ -2715,6 +2894,7 @@ export const ROUTES = {
   oakStreetBridge: {
     name: "Oak Street Bridge",
     regions: [REGIONS.vancouver, REGIONS.richmond],
+    osmRelations: [11255695],
     legs: [
       {
         videos: {
@@ -2729,6 +2909,7 @@ export const ROUTES = {
   odlin: {
     name: "Odlin",
     regions: [REGIONS.richmond],
+    osmRelations: [17480707],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.odlinWb } }],
     notes:
       "Very flat. Some parts lack any signage, and it's easy to miss some turns. The east end is very close to the end of Shell Rd Trail, but there's no connection. Odlin park doesn't have proper curb ramps for cyclists. It's not exactly clear where the route ends at the west.",
@@ -2736,6 +2917,7 @@ export const ROUTES = {
   offBroadway: {
     name: "Off Broadway",
     regions: [REGIONS.vancouver],
+    osmRelations: [162071],
     legs: [
       {
         videos: {
@@ -2750,6 +2932,7 @@ export const ROUTES = {
   ontario: {
     name: "Ontario",
     regions: [REGIONS.vancouver],
+    osmRelations: [162090],
     legs: [
       {
         videos: {
@@ -2772,6 +2955,7 @@ export const ROUTES = {
   pandora: {
     name: "Pandora",
     regions: [REGIONS.vancouver],
+    osmRelations: [13359450],
     legs: [
       {
         videos: {
@@ -2786,6 +2970,7 @@ export const ROUTES = {
   parkside: {
     name: "Parkside",
     regions: [REGIONS.richmond],
+    osmRelations: [2781687],
     legs: [
       {
         videos: {
@@ -2801,6 +2986,7 @@ export const ROUTES = {
     name: "Pattullo Bridge [Now Closed]",
     shortName: "Pattullo Bridge",
     regions: [REGIONS.newWestminster, REGIONS.surrey],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -2815,6 +3001,7 @@ export const ROUTES = {
   pender: {
     name: "Pender St",
     regions: [REGIONS.vancouver],
+    osmRelations: [1657375],
     legs: [
       {
         videos: {
@@ -2829,6 +3016,7 @@ export const ROUTES = {
   pinetree: {
     name: "Pinetree Way",
     regions: [REGIONS.coquitlam],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -2843,6 +3031,7 @@ export const ROUTES = {
   pittRiverBridge: {
     name: "Pitt River Bridge",
     regions: [REGIONS.portCoquitlam, REGIONS.pittMeadows],
+    osmRelations: [3070992],
     legs: [
       {
         videos: {
@@ -2858,6 +3047,7 @@ export const ROUTES = {
     name: "Traboulay PoCo Trail",
     shortName: "PoCo Trail",
     regions: [REGIONS.portCoquitlam],
+    osmRelations: [2583320],
     isIncomplete: true,
     legs: [
       { name: "South Pitt River", videos: { eastbound: ROUTE_VIDEOS.pocoEb } },
@@ -2868,6 +3058,7 @@ export const ROUTES = {
   portMannBridge: {
     name: "Port Mann Bridge",
     regions: [REGIONS.coquitlam, REGIONS.surrey],
+    osmRelations: [5333528],
     legs: [
       {
         videos: {
@@ -2883,12 +3074,14 @@ export const ROUTES = {
     name: "Port Royal River Trail",
     shortName: "Port Royal River T.",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18549849],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.portRoyalEb } }],
     notes: "Flat, varying surface quality.",
   },
   portside: {
     name: "Portside",
     regions: [REGIONS.vancouver],
+    osmRelations: [162137],
     legs: [
       {
         videos: {
@@ -2904,6 +3097,7 @@ export const ROUTES = {
     name: "Portside Gap",
     isGap: true,
     regions: [REGIONS.vancouver],
+    osmRelations: [],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.portsideGapWb } }],
     notes:
       "The city would like to fill this gap along Powell between McLean and Wall, but re-allocating space is tricky. Currently, outside of rush hour, it can be done westbound, but eastbound is very bad due to needing to turn left onto Water.",
@@ -2911,6 +3105,7 @@ export const ROUTES = {
   powell: {
     name: "Powell",
     regions: [REGIONS.vancouver],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -2925,6 +3120,7 @@ export const ROUTES = {
   princeEdward: {
     name: "Prince Edward",
     regions: [REGIONS.vancouver],
+    osmRelations: [5343084],
     legs: [
       {
         videos: {
@@ -2939,6 +3135,7 @@ export const ROUTES = {
   queens: {
     name: "W Queens Rd",
     regions: [REGIONS.northVancouver],
+    osmRelations: [],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.wQueensWb } }],
     notes:
       "New 2026 (semi-)protected lanes connecting (almost) Edgemont Village to Delbrook Community Center. It will be extended further east in a future phase.",
@@ -2947,6 +3144,7 @@ export const ROUTES = {
     name: "Queensborough Bridge",
     shortName: "Queensborough B.",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18612411],
     legs: [
       {
         videos: {
@@ -2961,6 +3159,7 @@ export const ROUTES = {
   queensbury: {
     name: "Queensbury Ave",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643974],
     legs: [
       {
         videos: {
@@ -2975,6 +3174,7 @@ export const ROUTES = {
   railway: {
     name: "Railway Ave",
     regions: [REGIONS.richmond],
+    osmRelations: [2781678],
     legs: [
       {
         videos: {
@@ -2989,6 +3189,7 @@ export const ROUTES = {
   railwayGreenway: {
     name: "Railway Greenway",
     regions: [REGIONS.richmond],
+    osmRelations: [18553319],
     legs: [
       {
         videos: {
@@ -3003,6 +3204,7 @@ export const ROUTES = {
   richards: {
     name: "Richards",
     regions: [REGIONS.vancouver],
+    osmRelations: [1620214],
     legs: [
       {
         videos: {
@@ -3017,6 +3219,7 @@ export const ROUTES = {
   ridgeway: {
     name: "Ridgeway",
     regions: [REGIONS.vancouver],
+    osmRelations: [1612106],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.ridgewayWb } }],
     notes:
       "An odd route with lots of hills. It mostly overlaps with various other routes (like Off Broadway and Midtown). It also splits into 2 branches between 22nd and Yew, which is not clearly signed - the north/east branch is more direct, but more confusing and less comfortable. The east section of the route, on 45th, has way too many cars using it.",
@@ -3024,6 +3227,7 @@ export const ROUTES = {
   riverPkwy: {
     name: "River Pkwy",
     regions: [REGIONS.richmond],
+    osmRelations: [18541281],
     legs: [
       {
         videos: {
@@ -3039,6 +3243,7 @@ export const ROUTES = {
     name: "Royal Oak",
     shortName: "Royal Oak",
     regions: [REGIONS.burnaby],
+    osmRelations: [17259174],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.royalOakSb } }],
     notes:
       "Very steep, but very quiet. Unfortunately, it doesn't quite take you all the way to Metrotown, BC Parkway, or any other useful destination/connection (besides the school).",
@@ -3047,6 +3252,7 @@ export const ROUTES = {
     name: "Rumble Street Urban Trail",
     shortName: "Rumble Urban Trail",
     regions: [REGIONS.burnaby],
+    osmRelations: [16308937],
     legs: [
       {
         videos: {
@@ -3061,6 +3267,7 @@ export const ROUTES = {
   rupert: {
     name: "Rupert St",
     regions: [REGIONS.vancouver],
+    osmRelations: [1620947],
     legs: [
       {
         videos: {
@@ -3075,6 +3282,7 @@ export const ROUTES = {
   russBaker: {
     name: "Russ Baker Way",
     regions: [REGIONS.richmond],
+    osmRelations: [2781708],
     legs: [
       {
         videos: {
@@ -3089,6 +3297,7 @@ export const ROUTES = {
   stAndrews: {
     name: "St Andrews Ave",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643975],
     legs: [
       {
         videos: {
@@ -3102,6 +3311,7 @@ export const ROUTES = {
   stGeorge: {
     name: "St George Rainway",
     regions: [REGIONS.vancouver],
+    osmRelations: [19418698],
     legs: [
       {
         name: "Phases 1 & 2: 10th Ave <-> 6th Ave",
@@ -3121,6 +3331,7 @@ export const ROUTES = {
   stJohns: {
     name: "Saint Johns St Path",
     regions: [REGIONS.portMoody],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -3136,6 +3347,7 @@ export const ROUTES = {
     name: "Sea Island Connector",
     shortName: "Sea Island Conn.",
     regions: [REGIONS.richmond],
+    osmRelations: [18549657],
     isOneWay: true,
     legs: [{ videos: { westbound: ROUTE_VIDEOS.seaIslandConnectorWb } }],
     notes:
@@ -3144,6 +3356,7 @@ export const ROUTES = {
   seaIslandPath: {
     name: "Sea Island Path",
     regions: [REGIONS.richmond],
+    osmRelations: [18549650],
     legs: [
       {
         name: "No. 2 Rd Bridge <-> Templeton Station",
@@ -3160,6 +3373,7 @@ export const ROUTES = {
   seaIslandWay: {
     name: "Sea Island Way",
     regions: [REGIONS.richmond],
+    osmRelations: [18549657],
     isOneWay: true,
     legs: [
       { videos: { eastbound: ROUTE_VIDEOS.seaIslandWayEb25 } },
@@ -3174,6 +3388,7 @@ export const ROUTES = {
   seaside: {
     name: "Seaside",
     regions: [REGIONS.vancouver],
+    osmRelations: [1905671],
     legs: [
       {
         name: "Coal Harbour",
@@ -3219,6 +3434,9 @@ export const ROUTES = {
   seasideBypass: {
     name: "Seaside Bypass",
     regions: [REGIONS.vancouver],
+    osmRelations: [
+      14889334, 11036159, 4793432, 1620215, 4783121, 1620213, 1620210, 1657427,
+    ],
     legs: [
       {
         name: "Beach",
@@ -3269,6 +3487,7 @@ export const ROUTES = {
   seaToRiver: {
     name: "Sea to River",
     regions: [REGIONS.burnaby],
+    osmRelations: [1568640],
     legs: [
       {
         videos: {
@@ -3287,6 +3506,7 @@ export const ROUTES = {
   seaview: {
     name: "Seaview",
     regions: [REGIONS.westVancouver],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -3302,6 +3522,7 @@ export const ROUTES = {
     name: "Second Narrows Bridge",
     shortName: "Second Narrows Br.",
     regions: [REGIONS.vancouver, REGIONS.northVancouver],
+    osmRelations: [3049298],
     legs: [
       {
         videos: {
@@ -3316,6 +3537,7 @@ export const ROUTES = {
   seventh: {
     name: "Seventh St",
     regions: [REGIONS.newWestminster],
+    osmRelations: [],
     legs: [
       {
         videos: {
@@ -3331,6 +3553,7 @@ export const ROUTES = {
     name: "Simon Fraser University Paths",
     shortName: "SFU Paths",
     regions: [REGIONS.burnaby],
+    osmRelations: [3070991],
     legs: [
       {
         name: "Burnaby Mountain Parkway",
@@ -3370,6 +3593,7 @@ export const ROUTES = {
   shellRoadTrail: {
     name: "Shell Rd Trail",
     regions: [REGIONS.richmond],
+    osmRelations: [1622328],
     legs: [
       {
         videos: {
@@ -3384,6 +3608,7 @@ export const ROUTES = {
   smithe: {
     name: "Smithe St",
     regions: [REGIONS.vancouver],
+    osmRelations: [15967766],
     legs: [
       {
         videos: {
@@ -3398,6 +3623,7 @@ export const ROUTES = {
   southDyke: {
     name: "South Dyke Rd",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18549662],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.southDykeEb } }],
     notes:
       "Very flat and mostly quiet since cars cannot connect with Derwent - bikes can, it has a shoulder.",
@@ -3405,6 +3631,7 @@ export const ROUTES = {
   southeast: {
     name: "Southeast",
     regions: [REGIONS.burnaby],
+    osmRelations: [154421],
     legs: [
       {
         videos: {
@@ -3419,6 +3646,7 @@ export const ROUTES = {
   spiritTrail: {
     name: "Spirit Trail",
     regions: [REGIONS.westVancouver, REGIONS.northVancouver],
+    osmRelations: [1153151],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.spiritTrailEb } }],
     notes:
       "Mostly quite flat, though the Moodyville section is high up, and the portion just west of here has a few brief branches which can be confusing. The shipyards section get very busy with pedestrians. Harbourside construction will (apparently) last until 2025. There are plans to extend the trail all the way to Deep Cove, but the route has not been determined.",
@@ -3427,6 +3655,7 @@ export const ROUTES = {
     name: "stal̕əw̓asəm (Riverview) Bridge",
     shortName: "stal̕əw̓asəm Bridge",
     regions: [REGIONS.newWestminster, REGIONS.surrey],
+    osmRelations: [164401],
     legs: [
       {
         videos: {
@@ -3452,6 +3681,7 @@ export const ROUTES = {
   stanleyParkLoop: {
     name: "Stanley Park Loop",
     regions: [REGIONS.vancouver],
+    osmRelations: [1905671],
     isOneWay: true,
     legs: [
       {
@@ -3472,6 +3702,7 @@ export const ROUTES = {
   stevestonHwy: {
     name: "Steveston Hwy Path",
     regions: [REGIONS.richmond],
+    osmRelations: [18540945],
     legs: [
       {
         videos: {
@@ -3486,6 +3717,7 @@ export const ROUTES = {
   sunrise: {
     name: "Sunrise",
     regions: [REGIONS.vancouver],
+    osmRelations: [164344],
     legs: [
       {
         videos: {
@@ -3500,6 +3732,7 @@ export const ROUTES = {
   tatlow: {
     name: "Tatlow",
     regions: [REGIONS.northVancouver],
+    osmRelations: [1643976],
     legs: [
       {
         videos: {
@@ -3514,6 +3747,7 @@ export const ROUTES = {
   templeton: {
     name: "Templeton St",
     regions: [REGIONS.richmond],
+    osmRelations: [18545807],
     legs: [
       {
         videos: {
@@ -3528,6 +3762,7 @@ export const ROUTES = {
   terminalPath: {
     name: "Terminal Ave Path", // Northern?
     regions: [REGIONS.vancouver],
+    osmRelations: [17543390],
     legs: [
       {
         videos: {
@@ -3543,6 +3778,7 @@ export const ROUTES = {
     name: "Thunderbird Blvd/Osoyoos Cr",
     shortName: "Thunderbird Blvd",
     regions: [REGIONS.ubc],
+    osmRelations: [14919129, 14923619],
     legs: [
       {
         videos: {
@@ -3557,6 +3793,7 @@ export const ROUTES = {
     name: "Trans Canada Hwy",
     isIncomplete: true,
     regions: [REGIONS.westVancouver],
+    osmRelations: [1155738],
     legs: [
       {
         name: "West Vancouver",
@@ -3573,6 +3810,7 @@ export const ROUTES = {
     name: "Trans Canada Trail",
     isIncomplete: true,
     regions: [REGIONS.vancouver, REGIONS.burnaby],
+    osmRelations: [1591195],
     legs: [
       {
         name: "Burnaby Heights & Capitol Hill",
@@ -3585,6 +3823,7 @@ export const ROUTES = {
   united: {
     name: "United Blvd",
     regions: [REGIONS.coquitlam],
+    osmRelations: [3256685],
     legs: [
       {
         videos: {
@@ -3599,6 +3838,7 @@ export const ROUTES = {
   university: {
     name: "University Blvd",
     regions: [REGIONS.ubc],
+    osmRelations: [14893066],
     legs: [
       {
         videos: {
@@ -3613,6 +3853,7 @@ export const ROUTES = {
   universityDrE: {
     name: "University Dr E",
     regions: [REGIONS.burnaby],
+    osmRelations: [],
     isOneWay: true,
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.universityDrEEb } }],
     notes:
@@ -3621,6 +3862,7 @@ export const ROUTES = {
   uptownDowntown: {
     name: "Uptown/Downtown",
     regions: [REGIONS.newWestminster],
+    osmRelations: [18549859],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.uptownDowntownSb } }],
     notes:
       "Unclear if this route has a name, but signs point you to 'Uptown' or 'Downtown' depending on the direction of travel. The south half is a steep hill.",
@@ -3628,6 +3870,7 @@ export const ROUTES = {
   valley: {
     name: "Valley",
     regions: [REGIONS.vancouver],
+    osmRelations: [164323],
     legs: [
       {
         videos: {
@@ -3642,6 +3885,7 @@ export const ROUTES = {
   victory: {
     name: "Victory",
     regions: [REGIONS.burnaby],
+    osmRelations: [154424],
     legs: [
       {
         videos: {
@@ -3656,6 +3900,7 @@ export const ROUTES = {
   walesDuchess: {
     name: "Wales Duchess",
     regions: [REGIONS.vancouver],
+    osmRelations: [13704762],
     legs: [
       {
         videos: {
@@ -3670,6 +3915,7 @@ export const ROUTES = {
   water: {
     name: "Water St",
     regions: [REGIONS.vancouver],
+    osmRelations: [19869442],
     legs: [
       {
         videos: {
@@ -3684,6 +3930,7 @@ export const ROUTES = {
   waterfront: {
     name: "Waterfront St",
     regions: [REGIONS.vancouver],
+    osmRelations: [18184987],
     legs: [
       {
         videos: {
@@ -3698,6 +3945,7 @@ export const ROUTES = {
   wesbrook: {
     name: "Wesbrook Mall",
     regions: [REGIONS.ubc],
+    osmRelations: [14923671],
     legs: [
       {
         videos: {
@@ -3712,6 +3960,7 @@ export const ROUTES = {
   westDyke: {
     name: "West Dyke Trail",
     regions: [REGIONS.richmond],
+    osmRelations: [2588495],
     legs: [{ videos: { northbound: ROUTE_VIDEOS.westDykeNb } }],
     notes:
       "Very flat, but the surface is gravel and varies a bit in quality. There's no clear signage on how to connect to other bike routes in Steveston at the south end.",
@@ -3719,12 +3968,14 @@ export const ROUTES = {
   westMall: {
     name: "West Mall",
     regions: [REGIONS.ubc],
+    osmRelations: [14892506, 14892507],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.westMallSb } }],
     notes: "Flat and direct. There seems to always be light traffic.",
   },
   westminsterHwy: {
     name: "Westminster Hwy",
     regions: [REGIONS.richmond],
+    osmRelations: [2781669],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.westminsterWb } }],
     notes:
       "Very flat. The only east-west connection. The painted lanes are beside the curb. The middle section is a reasonably nice shared use path. The west section is a standard shoulder. The shoulders in the east section are much less comfortable; westbound you are sandwiched between two highways. The East-West Connector overpass is quite bad.",
@@ -3733,6 +3984,7 @@ export const ROUTES = {
     name: "Westport/Southridge/Westmount/Mathers+",
     shortName: "Westport/Mathers+",
     regions: [REGIONS.westVancouver],
+    osmRelations: [11737899],
     legs: [
       {
         videos: {
@@ -3747,6 +3999,7 @@ export const ROUTES = {
   williams: {
     name: "Williams Rd",
     regions: [REGIONS.richmond],
+    osmRelations: [2781666],
     legs: [{ videos: { eastbound: ROUTE_VIDEOS.williamsEb } }],
     notes:
       "Very flat, lots of traffic. The only full east-west connection in south Richmond unfortunately. It's not great. The painted lanes are beside the curb.",
@@ -3755,6 +4008,7 @@ export const ROUTES = {
     name: "Willingdon Linear Park Urban Trail",
     shortName: "Willingdon L. Park",
     regions: [REGIONS.burnaby],
+    osmRelations: [19801416],
     legs: [
       {
         videos: {
@@ -3770,6 +4024,7 @@ export const ROUTES = {
     name: "Willingdon Urban Trail",
     shortName: "Willingdon Trail",
     regions: [REGIONS.burnaby],
+    osmRelations: [2585116],
     legs: [
       {
         videos: {
@@ -3784,6 +4039,7 @@ export const ROUTES = {
   windermere: {
     name: "Windermere",
     regions: [REGIONS.vancouver],
+    osmRelations: [5422563],
     legs: [
       {
         videos: {
@@ -3798,6 +4054,7 @@ export const ROUTES = {
   windsor: {
     name: "Windsor",
     regions: [REGIONS.vancouver],
+    osmRelations: [164334],
     legs: [
       {
         videos: {
@@ -3812,6 +4069,7 @@ export const ROUTES = {
     name: "Woodwards/Saunders",
     shortName: "Woodwards",
     regions: [REGIONS.richmond],
+    osmRelations: [17485017, 18641001],
     legs: [
       {
         videos: {
@@ -3826,6 +4084,7 @@ export const ROUTES = {
   york: {
     name: "York",
     regions: [REGIONS.vancouver],
+    osmRelations: [4793432],
     legs: [
       {
         videos: {
@@ -3840,6 +4099,7 @@ export const ROUTES = {
   yukon: {
     name: "Yukon",
     regions: [REGIONS.vancouver],
+    osmRelations: [164346],
     legs: [{ videos: { southbound: ROUTE_VIDEOS.yukonSb } }],
     notes:
       "A long hill, steep at times. Plenty of traffic north of 12th unfortunately. The painted lanes are often beside parked cars. A bit annoying to cross Broadway during the subway construction. The crossing/intersections at King Edward Ave were upgraded around 2023.",
