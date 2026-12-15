@@ -86,16 +86,20 @@ export default function RouteDetail({ mapRef }) {
           </span>
         </h2>
         <h4
-          title={distanceTitle}
           style={{
             textAlign: "center",
             marginBottom: "4px",
             marginTop: 0,
-            cursor: distanceTitle ? "help" : undefined,
           }}
         >
-          Distance: {formatDistance(distance)}
-          {distanceTitle && "*"}
+          <span
+            title={distanceTitle}
+            style={{
+              cursor: distanceTitle ? "help" : undefined,
+            }}>
+            Distance: {formatDistance(distance)}
+            {distanceTitle && "*"}
+          </span>
         </h4>
         <div
           title={proportionsTitle}
