@@ -18,7 +18,7 @@ export function removeWhiteSpaces(str) {
 }
 
 export const disclaimer =
-  "Disclaimer: While efforts are made to keep the data here accurate and up-to-date, no guarantees are provided and conditions may have changed.";
+  "Disclaimer: While efforts are made to keep the data here accurate and up-to-date, no guarantees are provided and conditions may have changed. When possible, links to the corresponding bike route(s) on Open Street Map (OSM) have been provided - these are more likely to be up-to-date.";
 
 const uppercaseFirstChar = (str) => `${str[0].toUpperCase()}${str.slice(1)}`;
 
