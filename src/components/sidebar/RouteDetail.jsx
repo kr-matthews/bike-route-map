@@ -36,8 +36,8 @@ export default function RouteDetail({ mapRef }) {
   const distanceTitle = isOneWay
     ? `${name} is one-way`
     : isAllBidirectional
-    ? undefined
-    : [
+      ? undefined
+      : [
         isAllOneWay
           ? null
           : `${formatDistance(bidirectionalDistance)} of two-way travel`,
