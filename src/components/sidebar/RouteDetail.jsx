@@ -1,4 +1,4 @@
-import { useContext } from "react";
+import { Fragment, useContext } from "react";
 import Leg from "./Leg";
 import { FilterContext } from "../../App";
 import { getBackgroundColor, getRouteBounds } from "../../utils/routes";
@@ -21,6 +21,7 @@ export default function RouteDetail({ mapRef }) {
     isIncomplete,
     isGap,
     notes,
+    osmRelations,
   } = selectedRoute;
 
   const isAllOneWay = bidirectionalDistance === 0;
@@ -101,7 +102,38 @@ export default function RouteDetail({ mapRef }) {
             {distanceTitle && "*"}
           </span>
         </h4>
-        <div
+        {!!osmRelations?.length && (
+          <h4
+            style={{
+              textAlign: "center",
+              marginBottom: "4px",
+              marginTop: 0,
+            }}>
+            <span
+              title={`Closest corresponding relation${osmRelations.length > 1 ? "s" : ""} on Open Street Map`}
+              style={{
+                cursor: "help",
+              }}
+            >
+              OSM:
+            </span>
+            {
+              osmRelations.map(
+                (osmRelation, index) => (<Fragment key={osmRelation}>
+                  {" "}
+                  <a
+                    href={`https://www.openstreetmap.org/relation/${osmRelation}`}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {osmRelation}
+                  </a>
+                  {index < osmRelations.length - 1 && ","}
+                </Fragment>
+                ))}
+          </h4>
+        )}
+        < div
           title={proportionsTitle}
           style={{
             marginRight: "0.5em",
