@@ -75,7 +75,7 @@ export default function Routes({ navigateTo, mapRef }) {
       <Search text={searchText} setText={setSearchText} />
 
       <p style={{ marginTop: 0, marginRight: "12px" }}>
-        Listing {routesToShow.length} route{s}. {region.notes} Routes generally have videos of the entire route, but they are sometimes broken up into multiple videos if the route is particularly long.
+        Listing {region.title === REGIONS.all.title ? "all" : ""} {routesToShow.length} route{s}{region.name ? ` in ${region.name}` : ""}. {region.notes} Routes generally have videos of the entire route, but they are sometimes broken up into multiple videos if the route is particularly long.
       </p>
 
       {routesToShow.length > 0 && (
