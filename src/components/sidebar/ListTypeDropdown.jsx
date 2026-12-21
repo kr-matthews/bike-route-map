@@ -10,9 +10,9 @@ export function ListTypeDropdown({ selected, setSelected }) {
       value={selected}
       onChange={(e) => setSelected(e.target.value)}
     >
-      {options.map(({ name }) => (
-        <option key={name} id={name}>
-          {name}
+      {options.map(({ name, title }) => (
+        <option key={title ?? name} id={title ?? name}>
+          {title ?? name}
         </option>
       ))}
     </select>

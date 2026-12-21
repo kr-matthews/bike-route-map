@@ -21,12 +21,12 @@ import { REGIONS } from "../../data/regions";
 
 export default function Routes({ navigateTo, mapRef }) {
   const [searchText, setSearchText] = useState("");
-  const [regionNameToShow, setRegionNameToShow] = useSavedState(
-    "list_region_name",
-    REGIONS.all.name
+  const [regionTitleToShow, setRegionTitleToShow] = useSavedState(
+    "list_region_title",
+    REGIONS.all.title,
   );
   const region = Object.entries(REGIONS).find(
-    ([_, { name }]) => name === regionNameToShow
+    ([_, { name, title }]) => (title ?? name) === regionTitleToShow
   )[1];
 
   // actual value not important, just that it changes;
@@ -49,15 +49,15 @@ export default function Routes({ navigateTo, mapRef }) {
             removeWhiteSpaces(searchText.toLowerCase()),
             name.toLowerCase()
           ) &&
-          (regionNameToShow === REGIONS.all.name ||
-            (regionNameToShow === REGIONS.inView.name &&
+          (regionTitleToShow === REGIONS.all.title ||
+            (regionTitleToShow === REGIONS.inView.title &&
               segmentBounds.some((segmentBound) =>
                 mapRef?.getBounds().intersects(segmentBound)
               )) ||
-            regions?.map(({ name }) => name).includes(regionNameToShow))
+            regions?.map(({ title, name }) => (title ?? name)).includes(regionTitleToShow))
       ),
     // eslint-disable-next-line
-    [searchText, regionNameToShow, mapRef, mapChangedIndicator]
+    [searchText, regionTitleToShow, mapRef, mapChangedIndicator]
   );
 
   const s = routesToShow.length === 1 ? "" : "s";
@@ -69,8 +69,8 @@ export default function Routes({ navigateTo, mapRef }) {
       navigateTo={navigateTo}
     >
       <ListTypeDropdown
-        selected={regionNameToShow}
-        setSelected={setRegionNameToShow}
+        selected={regionTitleToShow}
+        setSelected={setRegionTitleToShow}
       />
       <Search text={searchText} setText={setSearchText} />
 

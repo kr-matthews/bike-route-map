@@ -1,11 +1,13 @@
 export const REGIONS = {
   all: {
-    name: "All",
+    title: "All",
+    name: null,
     notes: null,
   },
 
   inView: {
-    name: "In View",
+    title: "In View",
+    name: null,
     notes:
       "Routes that are (approximately) in the current map view. Nearby routes may also appear depending on their geometry.",
   },
