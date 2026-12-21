@@ -73,7 +73,7 @@ export default function Upgrades({ navigateTo, mapRef }) {
       <UpgradeMarkerSetting />
 
       <p style={{ marginTop: 0, marginRight: "12px" }}>
-        Listing {upgradesToShow.length} upgrade{s}.
+        Listing {upgradesToShow.length} upgrade{s}. These cover the specific location of an infrastructure update.
       </p>
 
       {upgradesToShow.length > 0 && (
