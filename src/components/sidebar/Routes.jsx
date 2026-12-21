@@ -152,9 +152,9 @@ function Route({ route, mapRef }) {
       onContextMenu={
         bounds
           ? (e) => {
-              e.preventDefault();
-              mapRef.fitBounds(bounds);
-            }
+            e.preventDefault();
+            mapRef.fitBounds(bounds);
+          }
           : undefined
       }
     >

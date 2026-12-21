@@ -109,8 +109,8 @@ function Upgrade({ upgrade, mapRef }) {
   const background = isHighlighted
     ? COLOUR_HIGHLIGHTED
     : isSelected
-    ? DARK_BLUE
-    : LIGHT_BLUE;
+      ? DARK_BLUE
+      : LIGHT_BLUE;
   const textColour = isSelected || isHighlighted ? WHITE : BLACK;
   const displayName = upgrade.title;
   const region = upgrade.region.name;
