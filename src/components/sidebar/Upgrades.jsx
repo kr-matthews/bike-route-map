@@ -16,8 +16,8 @@ const booleanOptions = ["Show all", "Show only selected/highlighted"];
 export default function Upgrades({ navigateTo, mapRef }) {
   const [searchText, setSearchText] = useState("");
   const [regionNameToShow, setRegionNameToShow] = useSavedState(
-    "upgrade_region_name",
-    REGIONS.all.name
+    "upgrade_region_title",
+    REGIONS.all.title
   );
 
   // actual value not important, just that it changes;
@@ -46,10 +46,10 @@ export default function Upgrades({ navigateTo, mapRef }) {
                   routeName.toLowerCase()
                 )
               )) &&
-            (regionNameToShow === REGIONS.all.name ||
-              (regionNameToShow === REGIONS.inView.name &&
+            (regionNameToShow === REGIONS.all.title ||
+              (regionNameToShow === REGIONS.inView.title &&
                 mapRef?.getBounds().contains(position)) ||
-              region.name === regionNameToShow)
+              (region.title ?? region.name) === regionNameToShow)
         )
         .toSorted((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)),
     // eslint-disable-next-line
