@@ -3100,7 +3100,7 @@ export const ROUTES = {
     osmRelations: [],
     legs: [{ videos: { westbound: ROUTE_VIDEOS.portsideGapWb } }],
     notes:
-      "The city would like to fill this gap along Powell between McLean and Wall, but re-allocating space is tricky. Currently, outside of rush hour, it can be done westbound, but eastbound is very bad due to needing to turn left onto Water.",
+      "The city would like to fill this gap along Powell between McLean and Wall, but re-allocating space is tricky. Currently, outside of rush hour, it can be ridden westbound, but eastbound is very bad due to needing to turn left onto Water.",
   },
   powell: {
     name: "Powell",
