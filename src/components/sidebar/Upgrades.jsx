@@ -15,7 +15,7 @@ const booleanOptions = ["Show all", "Show only selected/highlighted"];
 
 export default function Upgrades({ navigateTo, mapRef }) {
   const [searchText, setSearchText] = useState("");
-  const [regionNameToShow, setRegionNameToShow] = useSavedState(
+  const [regionTitleToShow, setRegionTitleToShow] = useSavedState(
     "upgrade_region_title",
     REGIONS.all.title
   );
@@ -46,14 +46,14 @@ export default function Upgrades({ navigateTo, mapRef }) {
                   routeName.toLowerCase()
                 )
               )) &&
-            (regionNameToShow === REGIONS.all.title ||
-              (regionNameToShow === REGIONS.inView.title &&
+            (regionTitleToShow === REGIONS.all.title ||
+              (regionTitleToShow === REGIONS.inView.title &&
                 mapRef?.getBounds().contains(position)) ||
-              (region.title ?? region.name) === regionNameToShow)
+              (region.title ?? region.name) === regionTitleToShow)
         )
         .toSorted((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)),
     // eslint-disable-next-line
-    [searchText, regionNameToShow, mapRef, mapChangedIndicator]
+    [searchText, regionTitleToShow, mapRef, mapChangedIndicator]
   );
 
   const s = upgradesToShow.length === 1 ? "" : "s";
@@ -65,8 +65,8 @@ export default function Upgrades({ navigateTo, mapRef }) {
       navigateTo={navigateTo}
     >
       <ListTypeDropdown
-        selected={regionNameToShow}
-        setSelected={setRegionNameToShow}
+        selected={regionTitleToShow}
+        setSelected={setRegionTitleToShow}
       />
       <Search text={searchText} setText={setSearchText} />
 
