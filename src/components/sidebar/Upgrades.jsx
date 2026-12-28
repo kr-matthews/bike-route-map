@@ -19,6 +19,9 @@ export default function Upgrades({ navigateTo, mapRef }) {
     "upgrade_region_title",
     REGIONS.all.title
   );
+  const region = Object.entries(REGIONS).find(
+    ([_, { name, title }]) => (title ?? name) === regionTitleToShow
+  )[1];
 
   // actual value not important, just that it changes;
   // not sure how else to 'detect' that mapRef?.getBounds() has changed
@@ -73,7 +76,7 @@ export default function Upgrades({ navigateTo, mapRef }) {
       <UpgradeMarkerSetting />
 
       <p style={{ marginTop: 0, marginRight: "12px" }}>
-        Listing {upgradesToShow.length} upgrade{s}. These cover the specific location of an infrastructure update.
+        Listing {region.title === REGIONS.all.title ? "all" : ""} {upgradesToShow.length} upgrade{s}{region.name ? ` in ${region.name}` : ""}. These cover the specific location of an infrastructure update.
       </p>
 
       {upgradesToShow.length > 0 && (
