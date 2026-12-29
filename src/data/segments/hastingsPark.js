@@ -24,6 +24,9 @@ const HIGHWAY_BRIDGEWAY_N = [49.28379, -123.03209];
 const HIGHWAY_BRIDGEWAY_S = [49.28366, -123.03207];
 const HIGHWAY_BRIDGEWAY_SE = [49.28357, -123.03132];
 const PANDORA_EXTENSION_END = [49.28299, -123.0423];
+const PANDORA_EXT_ARCH = [49.28339, -123.03862];
+const ARCH_NE = [49.28441, -123.03614];
+const ARCH_NW = [49.28467, -123.03813];
 
 export const HASTINGS_PARK = [
   {
@@ -306,14 +309,24 @@ export const HASTINGS_PARK = [
   },
   {
     routeNames: [ROUTES.hastingsPark.name],
-    description: "miller east",
+    description: "miller at arch - old",
     type: "combined",
     videoIds: [ROUTE_VIDEOS.hastingsCassiarPandora.id],
+    isClosed: true,
     positions: [
       MILLER_MIDDLE,
       [49.2846, -123.03773],
       [49.28459, -123.03754],
-      [49.28442, -123.03627],
+      ARCH_NE,
+    ],
+  },
+  {
+    routeNames: [ROUTES.hastingsPark.name],
+    description: "miller east",
+    type: "combined",
+    videoIds: [ROUTE_VIDEOS.hastingsCassiarPandora.id],
+    positions: [
+      ARCH_NE,
       [49.28423, -123.0348],
       [49.28412, -123.03406],
       [49.28408, -123.03388],
@@ -339,9 +352,15 @@ export const HASTINGS_PARK = [
       [49.2851, -123.04163],
       [49.28511, -123.04157],
       [49.28511, -123.04152],
-      [49.28464, -123.03789],
-      MILLER_MIDDLE,
+      ARCH_NW,
     ],
+  },
+  {
+    routeNames: [ROUTES.hastingsPark.name],
+    description: "miller w of arch - old",
+    type: "combined",
+    isClosed: true,
+    positions: [ARCH_NW, [49.28464, -123.03789], MILLER_MIDDLE],
   },
   {
     routeNames: [ROUTES.hastingsPark.name],
@@ -353,7 +372,7 @@ export const HASTINGS_PARK = [
   },
   {
     routeNames: [ROUTES.hastingsPark.name],
-    description: "pandora to miller",
+    description: "pandora to arch",
     type: "mixed",
     videoIds: [ROUTE_VIDEOS.hastingsCassiarPandora.id],
     positions: [
@@ -365,7 +384,17 @@ export const HASTINGS_PARK = [
       [49.28354, -123.04087],
       [49.28352, -123.04042],
       [49.28342, -123.03889],
-      [49.28339, -123.03862],
+      PANDORA_EXT_ARCH,
+    ],
+  },
+  {
+    routeNames: [ROUTES.hastingsPark.name],
+    description: "missing section along w side of arch",
+    type: "mixed",
+    isClosed: true,
+    videoIds: [ROUTE_VIDEOS.hastingsCassiarPandora.id],
+    positions: [
+      PANDORA_EXT_ARCH,
       [49.28338, -123.03839],
       [49.28339, -123.0383],
       [49.28346, -123.03823],
