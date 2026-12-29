@@ -25,7 +25,9 @@ const updateSearchParams = (searchParams, keyValues) => {
   window.history.replaceState(
     {},
     "",
-    `${window.location.pathname}?${searchParams}`,
+    `${window.location.pathname}${
+      searchParams.size === 0 ? "" : "?"
+    }${searchParams}`,
   );
 };
 
