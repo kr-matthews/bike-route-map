@@ -6,12 +6,12 @@ import {
 import { ROUTES } from "../routes";
 import { ROUTE_VIDEOS } from "../videos/routes";
 
-const NB_LANE_END = [49.26783, -123.003];
+const WILLINGDON_HALIFAX_SE = [49.26784, -123.00299];
 const TRAIL_S = [49.26972, -123.00298];
 
 export const WILLINGDON_LINEAR_PARK = [
   {
-    description: "lane",
+    description: "nb lane along brentwood mall - 1",
     type: "dedicated",
     oneWay: "required",
     videoIds: [ROUTE_VIDEOS.willingdonLinearNb.id],
@@ -20,10 +20,23 @@ export const WILLINGDON_LINEAR_PARK = [
       WILLINGDON_LOUGHEED_SE,
       WILLINGDON_LOUGHEED_NE,
       [49.26671, -123.00299],
-      [49.26676, -123.00297],
-      [49.26702, -123.00291],
-      [49.26775, -123.00292],
-      NB_LANE_END,
+      [49.2668, -123.00296],
+      [49.267, -123.00293],
+      [49.2677, -123.00292],
+      WILLINGDON_HALIFAX_SE,
+    ],
+  },
+  {
+    description: "nb lane along brentwood mall - 2",
+    type: "dedicated",
+    oneWay: "required",
+    positions: [
+      WILLINGDON_HALIFAX_SE,
+      [49.2682, -123.00299],
+      [49.26822, -123.00297],
+      [49.26914, -123.00296],
+      [49.26919, -123.00299],
+      TRAIL_S,
     ],
   },
   {
@@ -33,7 +46,7 @@ export const WILLINGDON_LINEAR_PARK = [
     undesignated: true,
     videoIds: [ROUTE_VIDEOS.willingdonLinearNb.id],
     positions: [
-      NB_LANE_END,
+      WILLINGDON_HALIFAX_SE,
       [49.26803, -123.00304],
       [49.26964, -123.00304],
       TRAIL_S,
