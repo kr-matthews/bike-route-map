@@ -25,7 +25,7 @@ const updateSearchParams = (searchParams, keyValues) => {
   window.history.replaceState(
     {},
     "",
-    `${window.location.pathname}?${searchParams}`
+    `${window.location.pathname}?${searchParams}`,
   );
 };
 
@@ -151,7 +151,7 @@ export default function useFilters() {
   // search params
   const searchParams = useMemo(
     () => new URLSearchParams(window.location.search),
-    []
+    [],
   );
 
   // interactions
@@ -179,20 +179,20 @@ export default function useFilters() {
 
   const selectRouteName = useCallback(
     (routeName) => dispatchSelected({ type: "select-route", routeName }),
-    []
+    [],
   );
   const selectVideoId = useCallback(
     (videoId) => dispatchSelected({ type: "select-video", videoId }),
-    []
+    [],
   );
   const selectRouteNameAndVideoId = useCallback(
     (routeName, videoId) =>
       dispatchSelected({ type: "select-route-video", routeName, videoId }),
-    []
+    [],
   );
   const selectUpgradeId = useCallback(
     (upgradeId) => dispatchSelected({ type: "select-upgrade", upgradeId }),
-    []
+    [],
   );
 
   // filters
@@ -200,7 +200,7 @@ export default function useFilters() {
   const [filters, dispatchFilters] = useReducer(
     filtersReducer,
     true,
-    defaultFilters
+    defaultFilters,
   );
 
   const isSegmentHidden = (segment) => {
